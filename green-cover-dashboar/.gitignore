@@ -1,0 +1,12 @@
+# Ignore virtual environments
+venv/
+__pycache__/
+
+# Ignore large data and model files
+*.tif
+*.keras
+*.pdf
+*.csv
+
+# Ignore OS files
+.DS_Store

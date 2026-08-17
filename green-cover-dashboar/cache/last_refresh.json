@@ -1,0 +1,21 @@
+{
+  "run_started_utc": "2026-08-01T12:50:37Z",
+  "run_finished_utc": "2026-08-01T14:32:32Z",
+  "duration_seconds": 6115.2,
+  "baseline_period": "2017-01-01 to 2017-12-31",
+  "recent_period": "2025-08-01 to 2026-08-01",
+  "districts_built": [
+    "coimbatore_tamil_nadu",
+    "dehradun_uttarakhand",
+    "nagpur_maharashtra",
+    "ernakulam_kerala",
+    "jaipur_rajasthan",
+    "bengaluru_urban_karnataka",
+    "kamrup_assam",
+    "nashik_maharashtra",
+    "ludhiana_punjab",
+    "visakhapatnam_ap"
+  ],
+  "districts_failed": [],
+  "status": "success"
+}
